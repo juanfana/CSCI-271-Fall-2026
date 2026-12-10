@@ -1,1 +1,3 @@
-A group of assignments intended to demonstrate the C++ tools attained in a college computer science course .
+A group of assignments intended to demonstrate the C++ tools attained in the CSCI 271 course .
+
+Readme files for all programs were tailored with the help of artificial intelligence.
